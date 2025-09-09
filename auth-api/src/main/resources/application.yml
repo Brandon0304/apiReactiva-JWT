@@ -1,0 +1,15 @@
+server:
+  port: 8080
+
+spring:
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5432/authdb
+    username: postgres
+    password: brandon123
+  security:
+    bcrypt:
+      strength: 12
+
+jwt:
+  secret: mySecretKey1234567890abcdefghijklmnopqrstuvwxyz123456
+  expiration: 86400000
